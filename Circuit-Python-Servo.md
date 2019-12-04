@@ -1,6 +1,6 @@
-# Hello CircuitPython (and Metro and Mu)
+# Circuit python servo
 ## Objective
-The Objective of this assignment was to introduce us to our new tools. we learned how to code in circuitpython and how the Metro Worked. We also learned with a new program called Mu
+During this exercise I learned how to use Circuit python with servos. To do this we had to learn more about PWN and power control. 
 ## Pictures
 
 
