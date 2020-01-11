@@ -20,6 +20,6 @@ my_servo = servo.Servo(pwm)
 * This code snippet gives you a start to making the servo rotate. Next, you just need angles and degrees to make it turn.
 
 ### Problems
-I had problems getting the servo to turn but after I got to 
-##### What I Learned!
-I learned how to once again make a servo turn but this time using my fingers to touch a wire. 
+I had problems getting the servo to turn but after I got to turn it was pretty easy from there and I was able to complete the assignment.
+#### What I Learned!
+I learned how to use code to make a servo spin from a pwm Input. I also learned how to wire a servo up to a metro and how to use touch.
