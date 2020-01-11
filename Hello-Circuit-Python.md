@@ -7,7 +7,7 @@ The objective of the assignment was to take the new tools we have acquired. The 
 * Credit [Dr. Shields](https://github.com/DoctorShields/CircuitPython)
 
 ## Lessons Learned
-
+I learned how to take the Metro Express to cause an LED to fade in and out. This exercise was able to show the power of circuit python and the Metro Express. We learned how to use PWM to very the amount of current going to the LED. It We also Learned around PulseIO a Powerful new tool that allows to control a lot about the LED and set the pin
 
 ### Code
 
