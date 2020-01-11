@@ -1,7 +1,7 @@
-# Hello CircuitPython (and Metro and Mu)
+# Hello Circuit-Python (and Metro and Mu)
 ## Objective
-The Objective of this assignment was to introduce us to our new tools. we learned how to code in circuitpython and how the Metro Worked. We also learned with a new program called Mu
-## Pictures
+The objective of the assignment was to take the new tools we have acquired. The Metro Express is like an Arduino on steroids. While the Ardunio is a micro controller that takes words and turns them into 1s and 0s which means its slower and docent have the multi function ability of the Metro Express. The metro Express is a micro Computer! that can take direct commands for the highly variable and functional circuit python language. We where tasked with making lights fade in and out with our new tool.
+## Pictures 
 
 
 ## Lessons Learned
