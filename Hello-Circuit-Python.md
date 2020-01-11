@@ -9,10 +9,12 @@ The objective of the assignment was to take the new tools we have acquired. The 
 
 ### Code
 
-`led = pulseio.PWMOut(board.D13, frequency=5000, duty_cycle=0)    # sets up pin.
+`
+led = pulseio.PWMOut(board.D13, frequency=5000, duty_cycle=0)    # sets up pin.
 
 while True:
     for i in range(100):
         # PWM LED up and down
-        if i < 50:`
+        if i < 50:
+` 
 
