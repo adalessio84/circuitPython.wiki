@@ -4,7 +4,7 @@ The objective of the assignment was to take the new tools we have acquired. The 
 ## Pictures 
 <img src="media/led_fade.png" width="300px" /> 
 
-* I got this from [Dr. Shields](https://github.com/DoctorShields/CircuitPython)
+* Credit [Dr. Shields](https://github.com/DoctorShields/CircuitPython)
 
 ## Lessons Learned
 
