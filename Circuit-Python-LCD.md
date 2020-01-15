@@ -1,12 +1,7 @@
 ## LCD Screen and button
 
 ### Objective
-
-The last assignment I did was I hooked up a button
-and LCD screen to my metro board and then created a
-code that allows it to count up by one on the LCD
-if the button is pressed. The most difficult part was
-trying to do it without an excessive use of time.sleep
+In this assignment we learn how to use buttons to count up and even down and then display it on the LCD like we did when we where learning how to use the Aurdino. The big Diffrence I have fond between the two
 
 ### Pictures
 
