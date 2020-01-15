@@ -12,16 +12,26 @@ In this assignment I had 2 problems, getting the LCD screen to print what I want
 ### What I Learned!
 This assignment taught me how to use the LCD to count up and how to wire a button to it to do so. I also taught me to design a code that counted upon click instead of on delay which was helpful and interesting
 ### Code
-```python
+```import time
+import math
+import board
 from lcd.lcd import LCD
 from lcd.i2c_pcf8574_interface import I2CPCF8574Interface
-
+from digitalio import DigitalInOut, Direction, Pull
 from lcd.lcd import CursorMode
-button_a = digitalio.DigitalInOut(board.BUTTON_A)
-button_a.direction = digitalio.Direction.INPUT
-button_a.pull = digitalio.Pull.DOWN
+button = DigitalInOut(board.D8)
 
-button_b = digitalio.DigitalInOut(board.BUTTON_B)
-button_b.direction = digitalio.Direction.INPUT
-button_b.pull = digitalio.Pull.DOWN
+button.direction = Direction.INPUT
+button.pull = Pull.UP
+lcd = LCD(I2CPCF8574Interface(0x27), num_rows=4, num_cols=20)
+
+lcd.set_cursor_pos(1, 4)
+lcd.print("Here I am")
+#while True:
+#    lcd.print("Hello")
+#    if not button.value:
+#    lcd.print("Hello")
+#    else:
+#        print("no")
+#    time.sleep(0.1)
 ```
